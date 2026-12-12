@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMMA для Android — скачать бесплатно</title>
+<meta name="description" content="Время молитв в Ингушетии, Коран, дневник и календарь хиджры. Бесплатная установка на Android без регистрации и кода активации.">
+<meta name="theme-color" content="#062f29"><meta name="referrer" content="no-referrer">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ibragimpadiev286-hue.github.io/umma-android/"><meta property="og:image" content="https://ibragimpadiev286-hue.github.io/umma-android/umma.png">
+<meta property="og:title" content="UMMA для Android • Скачать бесплатно">
+<meta property="og:description" content="Время молитв, 604 страницы Корана, календарь и дневник. Без регистрации и оплаты.">
+<link rel="icon" href="umma.png" type="image/png">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--green:#062f29;--gold:#ffdf9a;--paper:#f8f7f0;--ink:#10352e}
+body{margin:0;color:var(--ink);font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:var(--paper)}
+a{color:inherit;text-underline-offset:.2em}button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid #ca8720;outline-offset:5px}
+.wrap{width:min(1120px,90%);margin:auto}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 75% 48%,#155a49,transparent 58%),linear-gradient(115deg,#05221e,#083e33);color:#fffdf6}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 68%,#031c1a55);pointer-events:none}
+header,.intro{position:relative;z-index:1}
+header{display:flex;align-items:center;justify-content:space-between;padding:24px 0;border-bottom:1px solid #ffffff20}
+.logo,.share,.download,.small,.screens,.selectors{display:flex;align-items:center}
+.logo{gap:13px;font-size:23px;font-weight:600;letter-spacing:.23em}.logo img{width:46px;height:46px;border-radius:13px;box-shadow:0 0 0 1px #ffdc9838}
+.share{gap:9px;padding:10px 17px;border-radius:30px;font-weight:500;font-size:15px;border:1px solid #ffffff40}
+.share:hover,.selectors button:hover{background:#ffffff17}
+.intro{display:grid;grid-template-columns:55% 45%;padding:48px 0 50px;align-items:center;gap:0}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.13em;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:32px;height:1px;background:currentColor}
+h1,h2,p{margin:0}h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;line-height:1.04;letter-spacing:-.036em}
+h1{font-size:clamp(54px,5.75vw,80px);margin:18px 0 20px}
+h1 span{display:block;color:var(--gold)}
+.lead{max-width:490px;color:#dcf0e9;font-size:clamp(18px,1.52vw,22px);line-height:1.55}
+.actions{margin:30px 0 19px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.download{display:inline-flex;justify-content:center;gap:11px;color:#0b3229;font-size:18px;font-weight:700;text-decoration:none;background:linear-gradient(104deg,#fff1bf,#f6ce80);box-shadow:0 8px 26px #01151042;border-radius:16px;padding:17px 24px;min-height:60px}
+.download:hover{filter:brightness(1.06)}.instructions{color:#e5f1eb;font-size:16px}
+.meta{color:#bad6cd;font-size:15px;font-variant-numeric:tabular-nums}
+.small{max-width:450px;gap:18px;margin-top:30px;color:#d4ebe3;font-size:15px}
+.small img{display:block;width:94px;height:94px;border-radius:10px}
+.small a{display:inline-flex}.small b{color:#fff;display:block;margin-bottom:3px}
+.screens{position:relative;isolation:isolate;flex-direction:column;justify-content:center;gap:22px;min-width:0;margin:0}
+.ornament{position:absolute;z-index:-1;width:135%;max-width:none;top:45%;left:50%;transform:translate(-50%,-50%);pointer-events:none}
+.phone{background:#0b1916;border-radius:36px;padding:8px;box-shadow:0 0 0 1px #f4d395aa,0 30px 65px #00151070;width:min(294px,85%);display:block;text-decoration:none}
+.phone img{border-radius:29px;display:block;width:100%;height:auto;aspect-ratio:9/16}
+.selectors{gap:3px;box-shadow:inset 0 0 0 1px #fff3;border-radius:50px;padding:4px;background:#082a23b8}
+.selectors button{border-radius:50px;font-weight:500;font-size:15px;padding:10px 16px}
+.selectors button[aria-pressed=true]{background:#faf7e9;color:#0c392e}
+#notice{position:fixed;bottom:15px;left:50%;transform:translateX(-50%);z-index:4;background:white;color:#123e32;box-shadow:0 4px 20px #0002;border-radius:15px;font-size:15px;width:max-content;max-width:90vw}
+#notice:not(:empty){padding:15px 20px}
+#install{padding:65px 0 42px}h2{font-size:clamp(36px,4.4vw,55px)}ol{padding:0;margin:32px 0 36px;display:grid;grid-template-columns:repeat(3,1fr);gap:38px;list-style:none;counter-reset:n}
+li{counter-increment:n;position:relative;border-top:1px solid #9dbbae;padding:24px 0 0}
+li:before{content:"0"counter(n);font-variant-numeric:tabular-nums;color:#216b56;letter-spacing:.07em;font-size:15px;font-weight:600}
+li b{display:block;font-size:21px;margin:10px 0 6px;font-weight:600}li p,details p{color:#425d53;font-size:16px}
+details{border-top:1px solid #d5ded6;padding:18px 0}summary{cursor:pointer;font-weight:600}details p{margin-top:12px;max-width:820px}code{overflow-wrap:anywhere;font-size:14px}
+footer{padding:25px 0 36px;border-top:1px solid #d5ded6;display:flex;justify-content:space-between;color:#4f695f;gap:15px;flex-wrap:wrap;font-size:15px}
+@media(max-width:850px){.actions{gap:13px}.selectors button{padding:9px 11px}.phone{width:min(260px,83%)}.small{display:none}ol{gap:19px}}
+@media(max-width:710px){.wrap{width:min(89%,490px)}header{padding:17px 0}.logo{font-size:19px;gap:10px}.logo img{width:38px;height:38px;border-radius:11px}.share{font-size:14px;gap:6px;padding:9px 12px}.intro{grid-template-columns:1fr;padding:34px 0 30px;gap:36px}h1{font-size:clamp(45px,11vw,59px);margin:13px 0 16px}.eyebrow{font-size:11px}.lead{font-size:17px}.download{width:100%;font-size:17px;padding:16px 9px}.actions{margin:23px 0 12px;flex-direction:column;gap:13px}.meta{text-align:center;font-size:14px}.screens{gap:20px}.ornament{width:147%}.phone{width:min(74%,272px)}.selectors{max-width:100%}.selectors button{font-size:14px;padding:10px clamp(8px,2.9vw,16px)}#install{padding:39px 0 22px}ol{display:block;margin:24px 0}li{padding:16px 0 20px 36px}li:before{position:absolute;left:0;top:20px}li b{margin:0 0 4px;font-size:19px}.instructions{font-size:15px}footer{font-size:14px}}
+@media(max-width:345px){.share svg{display:none}.selectors button{font-size:13px;padding:9px 8px}h1{font-size:40px}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero"><div class="wrap">
+<header><div class="logo"><img alt="" src="umma.png" width="46" height="46">UMMA</div>
+<button type="button" class="share" id="share"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>Поделиться</button>
+</header>
+<div class="intro">
+<div>
+<div class="eyebrow">Бесплатно для Android</div>
+<h1>Время молитв <span>и Коран</span></h1>
+<p class="lead">Расписание для Ингушетии, напоминания, календарь хиджры и личный дневник. Все 604 страницы Корана можно читать без интернета.</p>
+<div class="actions">
+<a class="download" href="https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Скачать для Android</a>
+<a class="instructions" href="#install">Как установить</a></div>
+<p class="meta">APK · 222 МБ &nbsp; / &nbsp; Android 5.0+ &nbsp; / &nbsp; 1.0.4</p>
+<div class="small"><a href="qr.png"><img alt="QR-код страницы UMMA" src="qr.png" width="94" height="94"></a><div><b>Откройте на телефоне</b>Наведите камеру на QR-код,<br>чтобы перейти к установке.</div></div>
+</div>
+<figure class="screens" aria-label="Снимки приложения">
+<svg class="ornament" aria-hidden="true" viewBox="-320 -320 640 640" fill="none" stroke="#f7db90" stroke-width=".75" opacity=".37">
+<defs><g id="petal"><path d="M0 -305 48 -229 0 -151 -48 -229Z M0 -305 69 -172 0 -110 -69 -172Z"/><path d="M0 -275Q75 -222 0 -150Q-75 -222 0 -275Z"/></g></defs>
+<circle r="304"/><circle r="295" stroke-dasharray="2 7"/><circle r="213"/>
+<use href="#petal" transform="rotate(0)"/><use href="#petal" transform="rotate(22.5)"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(67.5)"/><use href="#petal" transform="rotate(90)"/><use href="#petal" transform="rotate(112.5)"/><use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(157.5)"/><use href="#petal" transform="rotate(180)"/><use href="#petal" transform="rotate(202.5)"/><use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(247.5)"/><use href="#petal" transform="rotate(270)"/><use href="#petal" transform="rotate(292.5)"/><use href="#petal" transform="rotate(315)"/><use href="#petal" transform="rotate(337.5)"/>
+</svg>
+<a class="phone" href="today.png" id="zoom" aria-label="Открыть снимок крупнее"><img src="today.png" width="720" height="1280" id="screen" alt="Сегодня — время молитв"></a>
+<figcaption class="selectors">
+<button type="button" data-file="today.png" aria-pressed="true">Сегодня</button>
+<button type="button" data-file="quran.png" aria-pressed="false">Коран</button>
+<button type="button" data-file="calendar.png" aria-pressed="false">Календарь</button>
+</figcaption></figure>
+</div></div></section>
+<section class="wrap" id="install">
+<h2>Как установить UMMA</h2>
+<ol><li><b>Скачайте файл</b><p>Откройте эту страницу на Android и нажмите <a href="https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk">«Скачать для Android»</a>. Если ссылка не открывается в мессенджере, перейдите в браузер.</p></li>
+<li><b>Откройте UMMA.apk</b><p>Найдите файл в «Загрузках». Если Android запросит разрешение на установку, проверьте источник и разрешите установку для этого браузера или файлового менеджера.</p></li>
+<li><b>Нажмите «Установить»</b><p>Затем нажмите «Открыть». Регистрация и код активации не нужны. Разрешение на установку можно отключить. Для напоминаний включите уведомления в UMMA.</p></li></ol>
+<details><summary>Как обновить приложение и сохранить данные?</summary><p>Перед обновлением сохраните резервную копию. Установите новый APK поверх текущей версии. Если Android сообщает о несовместимой подписи, оставьте установленную версию и обратитесь в поддержку через меню «Ещё» в UMMA.</p></details>
+<details><summary>Сведения о файле и проверка подлинности</summary>
+<p>UMMA для Android · 1.0.4 (112) · <code>ru.namaz.offline</code>. Файл распространяется через <a href="https://github.com/ibragimpadiev286-hue/umma-android/releases/tag/v1.0.4">GitHub Releases</a>. Для обновлений используйте эту страницу.</p><p>SHA-256 файла UMMA.apk версии 1.0.4<br><code>dc0d111b9b30ce4b80e1adfd2728dd6f083ac7f63cddc1868d88c8c9efc8f1f7</code></p></details>
+<details><summary>Данные и разрешения</summary><p>Дневник, планы, закладки и настройки хранятся на телефоне. Микрофон используется для голосовых упражнений, геолокация — для определения местоположения. Для загрузки аудио и просмотра сетевого тафсира приложение обращается к внешним ресурсам. <a href="privacy.html">Подробнее о конфиденциальности</a>.</p></details>
+</section>
+</main>
+<footer class="wrap"><span>UMMA · Android</span><a href="qr.png">Сохранить QR-код</a><a href="https://github.com/ibragimpadiev286-hue/umma-android/releases">Все версии</a></footer>
+<div role="status" id="notice"></div>
+<script>
+const buttons=document.querySelectorAll('[data-file]'),pic=document.getElementById('screen'),zoom=document.getElementById('zoom');
+buttons.forEach(b=>b.onclick=()=>{pic.src=b.dataset.file;pic.alt='UMMA · '+b.textContent;zoom.href=b.dataset.file;buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b)))});
+document.getElementById('share').onclick=async()=>{
+ const url='https://ibragimpadiev286-hue.github.io/umma-android/';
+ if(navigator.share){try{await navigator.share({title:'UMMA для Android',text:'Скачать UMMA бесплатно',url});return}catch(e){if(e.name==='AbortError')return}}
+ try{await navigator.clipboard.writeText(url);const n=document.getElementById('notice');n.textContent='Ссылка скопирована';setTimeout(()=>n.textContent='',2600)}
+ catch{window.prompt('Скопируйте ссылку',url)}
+};
+</script></body></html>
