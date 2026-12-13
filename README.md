@@ -1,4 +1,14 @@
-# UMMA для Android
+# UMMA для iPhone и Android
+
+[Открыть общую страницу установки](https://ibragimpadiev286-hue.github.io/umma-android/)
+
+## iPhone
+
+Откройте [UMMA для iPhone](https://ibragimpadiev286-hue.github.io/umma-android/iphone/) в Safari. Нажмите «Поделиться» → «На экран „Домой“» → «Добавить». Если есть переключатель «Открыть как веб-приложение», включите его. Запустите с иконки при подключении к сети и дождитесь сообщения о готовности к работе без интернета.
+
+Для аудио нужна сеть. Для напоминаний при закрытом приложении экспортируйте события в Календарь. Системные виджеты в веб-версии недоступны. Перед удалением веб-приложения сохраните резервную копию.
+
+## Android
 
 **[Скачать UMMA.apk](https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk)** · Android 5.0 и новее · 222 МБ
 

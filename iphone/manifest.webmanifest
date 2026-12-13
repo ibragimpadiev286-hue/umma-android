@@ -1,0 +1,25 @@
+{
+  "name": "UMMA",
+  "short_name": "UMMA",
+  "id": "./",
+  "lang": "ru",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#061711",
+  "theme_color": "#061711",
+  "description": "Время молитв в Ингушетии, Коран, календарь хиджры и дневник.",
+  "icons": [
+    {
+      "src": "apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "umma.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

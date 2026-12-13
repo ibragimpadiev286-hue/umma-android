@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru"><head>
+<base href="/umma-android/iphone/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#061711">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="UMMA">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Бесплатная UMMA для iPhone. Время молитв, Коран, дневник и календарь хиджры. Добавьте на экран «Домой» в Safari.">
+<meta property="og:title" content="UMMA для iPhone">
+<meta property="og:description" content="Добавьте UMMA на экран «Домой» через Safari. Бесплатно, без регистрации.">
+<meta property="og:image" content="https://ibragimpadiev286-hue.github.io/umma-android/iphone/umma.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" href="umma.png"><link rel="manifest" href="manifest.webmanifest">
+<title>UMMA</title>
+<style>
+*{box-sizing:border-box}html,body{height:100%;margin:0;background:#061711;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}body{color:#fff8e4}button,a{font:inherit;cursor:pointer;touch-action:manipulation}
+#cover{position:fixed;inset:0;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 27%,#154b3c,#061711 78%);text-align:center;z-index:500;overflow:auto;padding:max(24px,env(safe-area-inset-top)) 19px max(22px,env(safe-area-inset-bottom))}
+#cover>div{max-width:390px;width:100%;margin:auto}#cover[hidden],[hidden]{display:none!important}
+#icon{box-shadow:0 12px 35px #001d15a6;border-radius:25%;display:block;width:88px;height:88px;margin:0 auto 18px}
+h1{font-size:30px;letter-spacing:-.7px;line-height:1.13;margin:0 0 10px}p{line-height:1.45;margin:8px 0;color:#d4e5db;font-size:15px}
+ol{list-style:none;padding:0;text-align:left;counter-reset:n;border:1px solid #ecf8ef24;background:#fbfffc0a;border-radius:24px;margin:21px 0 16px}
+li{font-size:16px;line-height:1.4;padding:15px 0;display:flex;align-items:center;margin:0 15px;gap:12px}li+li{border-top:1px solid #ecf8ef19}
+li:before{content:counter(n);counter-increment:n;background:#fae0aa;border:1px solid #ffefc7;color:#093429;height:29px;flex:0 0 29px;display:grid;place-items:center;border-radius:50%;font-weight:700;font-size:14px}
+svg{display:inline-block;width:21px;height:21px;vertical-align:-4px;stroke:#ffe3a8;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+#cover button{display:block;color:#06291f;background:#ffe1a3;font-weight:650;border:0;width:100%;min-height:51px;border-radius:16px;padding:13px 15px;margin-top:16px}
+#cover .sub{background:none;color:#f8dfad;border:1px solid #fcdfab55;margin-top:10px}
+#cover small{font-size:13px;color:#c5d8cf;line-height:1.4;display:block;margin:10px auto}
+#cover a{color:#fae4b7}
+#loading i{display:block;position:relative;margin:20px auto;width:138px;height:3px;background:#ffffff20;border-radius:10px;overflow:hidden}#loading i:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#ffe8aa,transparent);animation:glow 1.4s ease-in-out infinite}
+@keyframes glow{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+@media (prefers-reduced-motion:reduce){#loading i:before{animation:none}}
+@media(max-height:695px){#icon{width:63px;height:63px;margin-bottom:10px}li{padding:9px 0;font-size:15px}h1{font-size:25px}ol{margin:12px 0}}
+</style></head>
+<body>
+<div id="cover"><div>
+<img id="icon" src="apple-touch-icon.png" alt="">
+<div id="install" hidden>
+<h1>UMMA для iPhone</h1>
+<p>Добавьте на экран «Домой» в Safari.<br>Бесплатно, без входа и пароля.</p>
+<ol>
+<li><span>В Safari нажмите <svg viewBox="0 0 24 24"><path d="M8 6l4-4 4 4M12 2v13M7 9H4v12h16V9h-3"/></svg> <b>«Поделиться»</b>. Иногда эта кнопка в меню «…».</span></li>
+<li><span>Прокрутите вниз и выберите <b>«На экран „Домой“»</b> <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 7v10M7 12h10"/></svg></span></li>
+<li><span>Если есть пункт <b>«Открыть как веб-приложение»</b>, включите его. Нажмите <b>«Добавить»</b>.</span></li>
+</ol>
+<p>В первый раз откройте UMMA с нового значка при включённом интернете.</p>
+<button id="open" type="button">Попробовать без установки</button>
+<small>Из мессенджера скопируйте ссылку в Safari.</small>
+<button class="sub" id="copy" type="button">Скопировать ссылку для Safari</button>
+<small><a href="../">Общая страница для Android и iPhone</a></small>
+</div>
+<div id="loading"><h1>UMMA</h1><p id="status">Открываем приложение…</p><i></i>
+<div id="failed" hidden><p>Проверьте интернет и свободное место.</p><button id="retry">Повторить</button><small><a href="../">На страницу установки</a></small></div>
+</div>
+<noscript>Для запуска включите JavaScript в Safari.</noscript>
+</div></div>
+<script src="platform.js"></script>
+</body></html>

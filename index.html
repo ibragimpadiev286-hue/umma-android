@@ -3,14 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>UMMA для Android — скачать бесплатно</title>
-<meta name="description" content="Время молитв в Ингушетии, Коран, дневник и календарь хиджры. Бесплатная установка на Android без регистрации и кода активации.">
+<title>UMMA для iPhone и Android — скачать бесплатно</title>
+<meta name="description" content="Время молитв в Ингушетии, Коран, дневник и календарь хиджры. Бесплатная установка на iPhone и Android без регистрации и кода активации.">
 <meta name="theme-color" content="#062f29"><meta name="referrer" content="no-referrer">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ibragimpadiev286-hue.github.io/umma-android/"><meta property="og:image" content="https://ibragimpadiev286-hue.github.io/umma-android/umma.png">
-<meta property="og:title" content="UMMA для Android • Скачать бесплатно">
+<meta property="og:title" content="UMMA для iPhone и Android • Скачать бесплатно">
 <meta property="og:description" content="Время молитв, 604 страницы Корана, календарь и дневник. Без регистрации и оплаты.">
-<link rel="icon" href="umma.png" type="image/png">
+<link rel="apple-touch-icon" href="iphone/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="UMMA">
+<script>
+if (navigator.standalone || matchMedia('(display-mode:standalone)').matches) location.replace('iphone/');
+if (/iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform==='MacIntel'&& navigator.maxTouchPoints>1)) document.documentElement.classList.add('apple');
+</script>
+<link rel="icon"  href="umma.png" type="image/png">
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:light;--green:#062f29;--gold:#ffdf9a;--paper:#f8f7f0;--ink:#10352e}
@@ -58,6 +65,18 @@ footer{padding:25px 0 36px;border-top:1px solid #d5ded6;display:flex;justify-con
 @media(max-width:850px){.actions{gap:13px}.selectors button{padding:9px 11px}.phone{width:min(260px,83%)}.small{display:none}ol{gap:19px}}
 @media(max-width:710px){.wrap{width:min(89%,490px)}header{padding:17px 0}.logo{font-size:19px;gap:10px}.logo img{width:38px;height:38px;border-radius:11px}.share{font-size:14px;gap:6px;padding:9px 12px}.intro{grid-template-columns:1fr;padding:34px 0 30px;gap:36px}h1{font-size:clamp(45px,11vw,59px);margin:13px 0 16px}.eyebrow{font-size:11px}.lead{font-size:17px}.download{width:100%;font-size:17px;padding:16px 9px}.actions{margin:23px 0 12px;flex-direction:column;gap:13px}.meta{text-align:center;font-size:14px}.screens{gap:20px}.ornament{width:147%}.phone{width:min(74%,272px)}.selectors{max-width:100%}.selectors button{font-size:14px;padding:10px clamp(8px,2.9vw,16px)}#install{padding:39px 0 22px}ol{display:block;margin:24px 0}li{padding:16px 0 20px 36px}li:before{position:absolute;left:0;top:20px}li b{margin:0 0 4px;font-size:19px}.instructions{font-size:15px}footer{font-size:14px}}
 @media(max-width:345px){.share svg{display:none}.selectors button{font-size:13px;padding:9px 8px}h1{font-size:40px}}
+.actions{gap:12px;margin:27px 0 15px}
+.actions .download{min-height:60px;font-size:17px;padding:15px 20px}
+.actions .ios,.apple .actions .android{box-shadow:none;background:#ffffff0b;border:1px solid #e8fafa80;color:#fff}
+.apple .actions .ios{order:-1;background:linear-gradient(104deg,#fff1bf,#f6ce80);color:#0b3229;border:0}
+.meta{line-height:1.55}.meta a{color:#eafaf2}
+#install{padding-top:48px}#install h3{margin:0 0 6px;font-size:23px}
+#install h2{margin-bottom:26px}
+.iphone-guide{font-size:17px;line-height:1.6;border-radius:22px;border:1px solid #c9ded6;background:#e8f3ec;padding:24px;margin:0 0 32px}
+.iphone-guide p+p{margin-top:12px}
+.iphone-guide a{font-weight:600}
+@media(min-width:711px) and (max-width:1010px){.actions .download{font-size:16px;min-height:54px;padding:14px 15px;width:86%}}
+@media(max-width:710px){.actions{margin:21px 0 13px}.actions .download{min-height:54px;padding:12px 10px}.intro{padding-top:23px}.meta{font-size:14px}.iphone-guide{padding:18px}}
 </style>
 </head>
 <body>
@@ -68,13 +87,13 @@ footer{padding:25px 0 36px;border-top:1px solid #d5ded6;display:flex;justify-con
 </header>
 <div class="intro">
 <div>
-<div class="eyebrow">Бесплатно для Android</div>
+<div class="eyebrow">Бесплатно · iPhone и Android</div>
 <h1>Время молитв <span>и Коран</span></h1>
 <p class="lead">Расписание для Ингушетии, напоминания, календарь хиджры и личный дневник. Все 604 страницы Корана можно читать без интернета.</p>
 <div class="actions">
-<a class="download" href="https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Скачать для Android</a>
-<a class="instructions" href="#install">Как установить</a></div>
-<p class="meta">APK · 222 МБ &nbsp; / &nbsp; Android 5.0+ &nbsp; / &nbsp; 1.0.4</p>
+<a class="download android" href="https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk"><svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Скачать для Android</a>
+<a class="download ios" href="iphone/"><svg aria-hidden="true" width="22" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round"><rect x="5" y="1.6" width="14" height="21" rx="3"/><path d="M10 4h4m-3 15.5h2"/></svg>Установить на iPhone</a></div>
+<p class="meta">iPhone · Через Safari &nbsp; / &nbsp; Android · APK 222 МБ<br><a href="#install">Как установить UMMA</a></p>
 <div class="small"><a href="qr.png"><img alt="QR-код страницы UMMA" src="qr.png" width="94" height="94"></a><div><b>Откройте на телефоне</b>Наведите камеру на QR-код,<br>чтобы перейти к установке.</div></div>
 </div>
 <figure class="screens" aria-label="Снимки приложения">
@@ -92,23 +111,39 @@ footer{padding:25px 0 36px;border-top:1px solid #d5ded6;display:flex;justify-con
 </div></div></section>
 <section class="wrap" id="install">
 <h2>Как установить UMMA</h2>
+<div class="iphone-guide">
+<h3>На iPhone</h3>
+<p>Откройте <a href="iphone/">UMMA в Safari</a>. Нажмите «Поделиться» → «На экран „Домой“». Если есть переключатель «Открыть как веб-приложение», включите его. Нажмите «Добавить».</p>
+<p>Запустите UMMA с нового значка при подключении к интернету. Дождитесь сообщения о готовности к работе без сети. Если вы перешли из мессенджера, скопируйте ссылку в Safari.</p>
+<p><a href="https://support.apple.com/ru-ru/guide/iphone/iphea86e5236/ios">Подсказка Apple</a> · <a href="iphone/?open=1">Открыть в браузере</a></p>
+</div>
+<h3>На Android</h3>
 <ol><li><b>Скачайте файл</b><p>Откройте эту страницу на Android и нажмите <a href="https://github.com/ibragimpadiev286-hue/umma-android/releases/latest/download/UMMA.apk">«Скачать для Android»</a>. Если ссылка не открывается в мессенджере, перейдите в браузер.</p></li>
 <li><b>Откройте UMMA.apk</b><p>Найдите файл в «Загрузках». Если Android запросит разрешение на установку, проверьте источник и разрешите установку для этого браузера или файлового менеджера.</p></li>
 <li><b>Нажмите «Установить»</b><p>Затем нажмите «Открыть». Регистрация и код активации не нужны. Разрешение на установку можно отключить. Для напоминаний включите уведомления в UMMA.</p></li></ol>
-<details><summary>Как обновить приложение и сохранить данные?</summary><p>Перед обновлением сохраните резервную копию. Установите новый APK поверх текущей версии. Если Android сообщает о несовместимой подписи, оставьте установленную версию и обратитесь в поддержку через меню «Ещё» в UMMA.</p></details>
+<details><summary>Что доступно в веб-версии на iPhone?</summary>
+<p>Время молитв для Ингушетии, Коран по аятам с поиском и закладками, дневник, уроки и календарь хиджры. Для аудио нужен интернет. Системных виджетов и фонового азана нет. В «Ещё» → «Мои напоминания» можно выгрузить ближайшие события для календаря телефона.</p>
+<p>Сохраняйте записи после запуска с иконки. Данные в Safari и установленной веб-версии могут храниться отдельно. Перед удалением приложения или очисткой данных сайта сделайте копию через «Ещё» → «Копия данных». <a href="privacy.html#iphone">Конфиденциальность на iPhone</a>.</p></details>
+<details><summary>Как обновить приложение на Android и сохранить данные?</summary><p>Перед обновлением сохраните резервную копию. Установите новый APK поверх текущей версии. Если Android сообщает о несовместимой подписи, оставьте установленную версию и обратитесь в поддержку через меню «Ещё» в UMMA.</p></details>
 <details><summary>Сведения о файле и проверка подлинности</summary>
-<p>UMMA для Android · 1.0.4 (112) · <code>ru.namaz.offline</code>. Файл распространяется через <a href="https://github.com/ibragimpadiev286-hue/umma-android/releases/tag/v1.0.4">GitHub Releases</a>. Для обновлений используйте эту страницу.</p><p>SHA-256 файла UMMA.apk версии 1.0.4<br><code>dc0d111b9b30ce4b80e1adfd2728dd6f083ac7f63cddc1868d88c8c9efc8f1f7</code></p></details>
-<details><summary>Данные и разрешения</summary><p>Дневник, планы, закладки и настройки хранятся на телефоне. Микрофон используется для голосовых упражнений, геолокация — для определения местоположения. Для загрузки аудио и просмотра сетевого тафсира приложение обращается к внешним ресурсам. <a href="privacy.html">Подробнее о конфиденциальности</a>.</p></details>
+<p>UMMA для iPhone и Android · 1.0.4 (112) · <code>ru.namaz.offline</code>. Файл распространяется через <a href="https://github.com/ibragimpadiev286-hue/umma-android/releases/tag/v1.0.4">GitHub Releases</a>. Для обновлений используйте эту страницу.</p><p>SHA-256 файла UMMA.apk версии 1.0.4<br><code>dc0d111b9b30ce4b80e1adfd2728dd6f083ac7f63cddc1868d88c8c9efc8f1f7</code></p></details>
+<details><summary>Данные и разрешения на Android</summary><p>Дневник, планы, закладки и настройки хранятся на телефоне. Микрофон используется для голосовых упражнений, геолокация — для определения местоположения. Для загрузки аудио и просмотра сетевого тафсира приложение обращается к внешним ресурсам. <a href="privacy.html">Подробнее о конфиденциальности</a>.</p></details>
 </section>
 </main>
-<footer class="wrap"><span>UMMA · Android</span><a href="qr.png">Сохранить QR-код</a><a href="https://github.com/ibragimpadiev286-hue/umma-android/releases">Все версии</a></footer>
+<footer class="wrap"><span>UMMA · iPhone и Android</span><a href="qr.png">Сохранить QR-код</a><a href="https://github.com/ibragimpadiev286-hue/umma-android/releases">Версии Android</a></footer>
 <div role="status" id="notice"></div>
 <script>
 const buttons=document.querySelectorAll('[data-file]'),pic=document.getElementById('screen'),zoom=document.getElementById('zoom');
+if(document.documentElement.classList.contains('apple')){
+  buttons.forEach(b=>b.dataset.file='ios-'+b.dataset.file);
+  pic.src=zoom.href=buttons[0].dataset.file;
+  pic.style.aspectRatio='390/844';
+  pic.width=780;pic.height=1688;
+}
 buttons.forEach(b=>b.onclick=()=>{pic.src=b.dataset.file;pic.alt='UMMA · '+b.textContent;zoom.href=b.dataset.file;buttons.forEach(t=>t.setAttribute('aria-pressed',String(t===b)))});
 document.getElementById('share').onclick=async()=>{
  const url='https://ibragimpadiev286-hue.github.io/umma-android/';
- if(navigator.share){try{await navigator.share({title:'UMMA для Android',text:'Скачать UMMA бесплатно',url});return}catch(e){if(e.name==='AbortError')return}}
+ if(navigator.share){try{await navigator.share({title:'UMMA для iPhone и Android',text:'Скачать UMMA бесплатно',url});return}catch(e){if(e.name==='AbortError')return}}
  try{await navigator.clipboard.writeText(url);const n=document.getElementById('notice');n.textContent='Ссылка скопирована';setTimeout(()=>n.textContent='',2600)}
  catch{window.prompt('Скопируйте ссылку',url)}
 };
