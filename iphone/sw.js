@@ -1,6 +1,6 @@
 'use strict';
 const prefix='umma-iphone-v1-';
-const cacheName=prefix+'a06b798da8c67660a5';
+const cacheName=prefix+'e4d4a1a1995b70440e';
 const files=["apple-touch-icon.png", "umma.png", "index.html", "manifest.webmanifest", "flutter_bootstrap.js", "platform.js", "main.dart.js", "canvaskit/canvaskit.js", "canvaskit/canvaskit.wasm", "version.json", "assets/AssetManifest.bin", "assets/AssetManifest.bin.json", "assets/FontManifest.json", "assets/NOTICES", "assets/fonts/MaterialIcons-Regular.otf", "assets/shaders/ink_sparkle.frag", "assets/shaders/stretch_effect.frag", "assets/assets/adhkar_ru.json", "assets/assets/amiri_quran.ttf", "assets/assets/arabic_1825.json", "assets/assets/classical_quotes.json", "assets/assets/index.json", "assets/assets/knowledge.json", "assets/assets/learning_v76.json", "assets/assets/noto_naskh_arabic.ttf", "assets/assets/quran-uthmani.txt", "assets/assets/roboto-bold.ttf", "assets/assets/roboto-medium.ttf", "assets/assets/roboto-regular.ttf", "assets/assets/roboto_license.txt", "assets/assets/schedule.csv", "assets/assets/soft_reminder.wav", "assets/assets/umma.png", "assets/assets/notices/AMIRI_OFL.txt", "assets/assets/notices/NOTO_NASKH_OFL.txt"];
 const base=self.registration.scope;
 const known=new Set(files.map(path=>new URL(path,base).href));
