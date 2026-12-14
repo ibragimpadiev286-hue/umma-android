@@ -194,7 +194,7 @@
   invite(){return share({url:homepage,title:'UMMA',text:'UMMA для iPhone и Android'});},
   share(text){return share({text});},
   async copy(text){if(await copy(text))notice('Скопировано');},
-  url(link){const url=new URL(link);if(url.protocol==='https:')window.open(url.href,'_blank','noopener,noreferrer');},
+  url(link){const url=new URL(link);if(url.protocol==='https:'){if(url.hostname==='wa.me')window.location.assign(url.href);else window.open(url.href,'_blank','noopener,noreferrer');}},
   play,stop,backup,restore,calendar,
   schedule(list){pending=list;tick();},
   async table(){const file=await pick('');return file?await file.text():null;},
